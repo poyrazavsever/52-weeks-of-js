@@ -1,6 +1,6 @@
 "use client";
 
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "poyraz-ui/molecules";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@drapeui/core/molecules";
 
 interface ExtraTopicItem {
   slug: string;

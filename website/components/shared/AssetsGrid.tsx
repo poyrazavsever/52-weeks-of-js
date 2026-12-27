@@ -1,7 +1,7 @@
 "use client";
 
 import { Icon } from "@iconify/react";
-import { Badge, Card, CardContent, CardHeader, CardTitle } from "poyraz-ui/atoms";
+import { Badge, Card, CardContent, CardHeader, CardTitle } from "@drapeui/core/atoms";
 import type { AssetsFile } from "@/lib/api";
 
 interface AssetsGridProps {

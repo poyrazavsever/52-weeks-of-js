@@ -7,7 +7,7 @@ import {
   BreadcrumbList,
   BreadcrumbPage,
   BreadcrumbSeparator,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 
 interface BreadcrumbsProps {
   phase: string;

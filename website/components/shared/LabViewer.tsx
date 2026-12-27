@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { Button, ScrollArea } from "poyraz-ui/atoms";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "poyraz-ui/molecules";
+import { Button, ScrollArea } from "@drapeui/core/atoms";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@drapeui/core/molecules";
 
 export interface LabFile {
   name: string;

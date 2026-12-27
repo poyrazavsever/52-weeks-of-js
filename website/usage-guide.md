@@ -1,6 +1,6 @@
-# Poyraz UI — Kullanım Dökümantasyonu
+# Drape UI — Kullanım Dökümantasyonu
 
-> **Poyraz UI**, minimal tasarım dili üzerine kurulmuş açık kaynaklı bir React bileşen kütüphanesidir.  
+> **Drape UI**, minimal tasarım dili üzerine kurulmuş açık kaynaklı bir React bileşen kütüphanesidir.  
 > Temiz kenarlar (`border`), hafif yuvarlaklık (`rounded-sm`), gölgesiz tasarım (`shadow-none`) ve `red-600` birincil renk paleti ile öne çıkar.
 
 ---
@@ -46,13 +46,13 @@
 
 ```bash
 # pnpm (önerilen)
-pnpm add poyraz-ui
+pnpm add @drapeui/core
 
 # npm
-npm install poyraz-ui
+npm install @drapeui/core
 
 # yarn
-yarn add poyraz-ui
+yarn add @drapeui/core
 ```
 
 ### Zorunlu Peer Bağımlılıklar
@@ -82,7 +82,7 @@ Projenizin kök CSS dosyasına (örn. `globals.css`) şunları ekleyin:
 
 ```css
 @import "tailwindcss";
-@import "poyraz-ui/preset.css";
+@import "@drapeui/core/preset.css";
 ```
 
 Bu preset şunları sağlar:
@@ -98,22 +98,22 @@ Bu preset şunları sağlar:
 
 ## Import Yolları
 
-Poyraz UI, tree-shaking desteği ile **dört giriş noktası** sunar:
+Drape UI, tree-shaking desteği ile **dört giriş noktası** sunar:
 
 ```tsx
 // Tümünü tek seferde import et
-import { Button, Dialog, Navbar } from "poyraz-ui";
+import { Button, Dialog, Navbar } from "@drapeui/core";
 
 // ✅ Önerilen — Tier bazlı import (daha küçük bundle)
-import { Button, Badge, Input } from "poyraz-ui/atoms";
-import { Dialog, Tabs, Select } from "poyraz-ui/molecules";
-import { Navbar, Footer, Sidebar } from "poyraz-ui/organisms";
+import { Button, Badge, Input } from "@drapeui/core/atoms";
+import { Dialog, Tabs, Select } from "@drapeui/core/molecules";
+import { Navbar, Footer, Sidebar } from "@drapeui/core/organisms";
 ```
 
 ### Utility Fonksiyonu
 
 ```tsx
-import { cn } from "poyraz-ui";
+import { cn } from "@drapeui/core";
 
 // clsx + tailwind-merge birleşimi
 cn("text-red-600", condition && "font-bold", className);
@@ -128,7 +128,7 @@ cn("text-red-600", condition && "font-bold", className);
 Birçok varyant ve boyutta kullanılabilen buton bileşeni.
 
 ```tsx
-import { Button } from "poyraz-ui/atoms";
+import { Button } from "@drapeui/core/atoms";
 
 <Button>Varsayılan</Button>
 <Button variant="secondary">İkincil</Button>
@@ -156,7 +156,7 @@ import { Button } from "poyraz-ui/atoms";
 ### Input
 
 ```tsx
-import { Input } from "poyraz-ui/atoms";
+import { Input } from "@drapeui/core/atoms";
 
 <Input placeholder="E-posta adresiniz" />
 <Input type="password" placeholder="Şifreniz" />
@@ -171,7 +171,7 @@ import { Input } from "poyraz-ui/atoms";
 ### Textarea
 
 ```tsx
-import { Textarea } from "poyraz-ui/atoms";
+import { Textarea } from "@drapeui/core/atoms";
 
 <Textarea placeholder="Mesajınızı yazın..." />
 <Textarea rows={6} />
@@ -182,7 +182,7 @@ import { Textarea } from "poyraz-ui/atoms";
 ### Badge
 
 ```tsx
-import { Badge } from "poyraz-ui/atoms";
+import { Badge } from "@drapeui/core/atoms";
 
 <Badge>Varsayılan</Badge>
 <Badge variant="secondary">İkincil</Badge>
@@ -209,7 +209,7 @@ import {
   CardDescription,
   CardContent,
   CardFooter,
-} from "poyraz-ui/atoms";
+} from "@drapeui/core/atoms";
 
 {
   /* Varsayılan Kart */
@@ -267,7 +267,7 @@ import {
 ### Typography
 
 ```tsx
-import { Typography } from "poyraz-ui/atoms";
+import { Typography } from "@drapeui/core/atoms";
 
 <Typography variant="h1">Ana Başlık</Typography>
 <Typography variant="h2">Alt Başlık</Typography>
@@ -301,8 +301,8 @@ import { Typography } from "poyraz-ui/atoms";
 ### Checkbox
 
 ```tsx
-import { Checkbox } from "poyraz-ui/atoms";
-import { Label } from "poyraz-ui/atoms";
+import { Checkbox } from "@drapeui/core/atoms";
+import { Label } from "@drapeui/core/atoms";
 
 <div className="flex items-center gap-2">
   <Checkbox id="terms" />
@@ -315,8 +315,8 @@ import { Label } from "poyraz-ui/atoms";
 ### Radio Group
 
 ```tsx
-import { RadioGroup, RadioGroupItem } from "poyraz-ui/atoms";
-import { Label } from "poyraz-ui/atoms";
+import { RadioGroup, RadioGroupItem } from "@drapeui/core/atoms";
+import { Label } from "@drapeui/core/atoms";
 
 <RadioGroup defaultValue="option-1">
   <div className="flex items-center gap-2">
@@ -335,8 +335,8 @@ import { Label } from "poyraz-ui/atoms";
 ### Switch
 
 ```tsx
-import { Switch } from "poyraz-ui/atoms";
-import { Label } from "poyraz-ui/atoms";
+import { Switch } from "@drapeui/core/atoms";
+import { Label } from "@drapeui/core/atoms";
 
 <div className="flex items-center gap-2">
   <Switch id="dark-mode" />
@@ -349,7 +349,7 @@ import { Label } from "poyraz-ui/atoms";
 ### Avatar
 
 ```tsx
-import { Avatar, AvatarImage, AvatarFallback } from "poyraz-ui/atoms";
+import { Avatar, AvatarImage, AvatarFallback } from "@drapeui/core/atoms";
 
 <Avatar>
   <AvatarImage src="/avatar.jpg" alt="Poyraz" />
@@ -362,7 +362,7 @@ import { Avatar, AvatarImage, AvatarFallback } from "poyraz-ui/atoms";
 ### Label
 
 ```tsx
-import { Label } from "poyraz-ui/atoms";
+import { Label } from "@drapeui/core/atoms";
 
 <Label htmlFor="email">E-posta</Label>;
 ```
@@ -374,7 +374,7 @@ import { Label } from "poyraz-ui/atoms";
 ### Separator
 
 ```tsx
-import { Separator } from "poyraz-ui/atoms";
+import { Separator } from "@drapeui/core/atoms";
 
 <Separator />                          {/* Yatay (varsayılan) */}
 <Separator orientation="vertical" />   {/* Dikey */}
@@ -385,7 +385,7 @@ import { Separator } from "poyraz-ui/atoms";
 ### Skeleton
 
 ```tsx
-import { Skeleton } from "poyraz-ui/atoms";
+import { Skeleton } from "@drapeui/core/atoms";
 
 <Skeleton className="h-4 w-[250px]" />
 <Skeleton className="h-12 w-12" />        {/* Avatar placeholder */}
@@ -403,7 +403,7 @@ import {
   PhoneInput,
   PasswordInput,
   UrlInput,
-} from "poyraz-ui/atoms";
+} from "@drapeui/core/atoms";
 
 {
   /* Sayı Girişi — artı/eksi butonlu */
@@ -452,7 +452,7 @@ import {
 Brutalist kırmızı offset gölgeli logo bileşeni.
 
 ```tsx
-import { Logo } from "poyraz-ui/atoms";
+import { Logo } from "@drapeui/core/atoms";
 
 <Logo href="/" src="/logo.png" width={48} height={48} alt="Marka" />
 <Logo />  {/* href olmadan — <span> olarak render */}
@@ -484,7 +484,7 @@ import {
   PatternZigzag,
   PatternDashedGrid,
   PatternRadial,
-} from "poyraz-ui/atoms";
+} from "@drapeui/core/atoms";
 
 {
   /* Overlay kullanımı */
@@ -514,7 +514,7 @@ import {
 ### ScrollArea
 
 ```tsx
-import { ScrollArea } from "poyraz-ui/atoms";
+import { ScrollArea } from "@drapeui/core/atoms";
 
 <ScrollArea className="h-[300px] w-full">{/* Uzun içerik */}</ScrollArea>;
 ```
@@ -534,7 +534,7 @@ import {
   DialogTitle,
   DialogDescription,
   DialogFooter,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 
 <Dialog>
   <DialogTrigger asChild>
@@ -569,7 +569,7 @@ import {
   ModalTitle,
   ModalDescription,
   ModalFooter,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 
 <Modal>
   <ModalTrigger asChild>
@@ -599,7 +599,7 @@ import {
 ### Tabs
 
 ```tsx
-import { Tabs, TabsList, TabsTrigger, TabsContent } from "poyraz-ui/molecules";
+import { Tabs, TabsList, TabsTrigger, TabsContent } from "@drapeui/core/molecules";
 
 <Tabs defaultValue="onizleme">
   <TabsList>
@@ -624,7 +624,7 @@ import {
   SelectItem,
   SelectGroup,
   SelectLabel,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 
 <Select>
   <SelectTrigger className="w-[200px]">
@@ -654,11 +654,11 @@ import {
   AccordionItem,
   AccordionTrigger,
   AccordionContent,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 
 <Accordion type="single" collapsible>
   <AccordionItem value="item-1">
-    <AccordionTrigger>Poyraz UI nedir?</AccordionTrigger>
+    <AccordionTrigger>Drape UI nedir?</AccordionTrigger>
     <AccordionContent>
       Minimal tasarım diline sahip bir React bileşen kütüphanesidir.
     </AccordionContent>
@@ -677,7 +677,7 @@ import {
 ### Alert
 
 ```tsx
-import { Alert, AlertTitle, AlertDescription } from "poyraz-ui/molecules";
+import { Alert, AlertTitle, AlertDescription } from "@drapeui/core/molecules";
 
 <Alert variant="info">
   <AlertTitle>Bilgi</AlertTitle>
@@ -699,7 +699,7 @@ import { Alert, AlertTitle, AlertDescription } from "poyraz-ui/molecules";
 ### Autocomplete
 
 ```tsx
-import { Autocomplete } from "poyraz-ui/molecules";
+import { Autocomplete } from "@drapeui/core/molecules";
 
 const options = [
   { value: "react", label: "React" },
@@ -746,7 +746,7 @@ import {
   CommandPaletteItem,
   CommandPaletteEmpty,
   CommandPaletteFooter,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 
 <CommandPalette>
   <CommandPaletteTrigger asChild>
@@ -789,8 +789,8 @@ import {
   FormControl,
   FormDescription,
   FormMessage,
-} from "poyraz-ui/molecules";
-import { Input, Button } from "poyraz-ui/atoms";
+} from "@drapeui/core/molecules";
+import { Input, Button } from "@drapeui/core/atoms";
 
 const schema = z.object({ email: z.string().email() });
 
@@ -863,7 +863,7 @@ import {
   NavbarMegaMenu,
   NavbarSearch,
   NavbarDivider,
-} from "poyraz-ui/organisms";
+} from "@drapeui/core/organisms";
 
 <Navbar variant="bordered" sticky autoHide>
   <NavbarMain>
@@ -926,7 +926,7 @@ import {
   SidebarSubMenuItem,
   SidebarUserProfile,
   SidebarFooter,
-} from "poyraz-ui/organisms";
+} from "@drapeui/core/organisms";
 
 <Sidebar variant="default" defaultCollapsed={false}>
   <SidebarHeader>
@@ -996,7 +996,7 @@ import {
   FooterDivider,
   FooterBottom,
   FooterBottomLinks,
-} from "poyraz-ui/organisms";
+} from "@drapeui/core/organisms";
 
 <Footer variant="full">
   <FooterGrid>
@@ -1041,7 +1041,7 @@ import {
 ### Announcement Bar
 
 ```tsx
-import { AnnouncementBar } from "poyraz-ui/organisms";
+import { AnnouncementBar } from "@drapeui/core/organisms";
 
 <AnnouncementBar
   variant="branded"
@@ -1070,7 +1070,7 @@ import { AnnouncementBar } from "poyraz-ui/organisms";
 ### DataTable
 
 ```tsx
-import { DataTable, type DataTableColumnDef } from "poyraz-ui/organisms";
+import { DataTable, type DataTableColumnDef } from "@drapeui/core/organisms";
 
 interface User {
   id: number;

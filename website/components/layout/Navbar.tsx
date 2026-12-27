@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
-import { Button } from "poyraz-ui/atoms";
+import { Button } from "@drapeui/core/atoms";
 import {
   Navbar as PoyrazNavbar,
   NavbarActions,
@@ -20,7 +20,7 @@ import {
   NavbarMobileMenu,
   NavbarMobileToggle,
   NavbarTopBar,
-} from "poyraz-ui/organisms";
+} from "@drapeui/core/organisms";
 import Logo from "./Logo";
 
 const navLinks = [

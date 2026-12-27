@@ -1,4 +1,4 @@
-import { Logo as PoyrazLogo } from "poyraz-ui/atoms";
+import { Logo as PoyrazLogo } from "@drapeui/core/atoms";
 
 export default function Logo() {
   return (

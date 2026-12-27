@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Icon } from "@iconify/react";
-import { Badge, Button, ScrollArea } from "poyraz-ui/atoms";
+import { Badge, Button, ScrollArea } from "@drapeui/core/atoms";
 import {
   Accordion,
   AccordionContent,
@@ -12,7 +12,7 @@ import {
   TabsContent,
   TabsList,
   TabsTrigger,
-} from "poyraz-ui/molecules";
+} from "@drapeui/core/molecules";
 import type { LabFile } from "@/lib/api";
 
 export interface ParsedLabFile extends LabFile {

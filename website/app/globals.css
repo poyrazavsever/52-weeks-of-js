@@ -1,6 +1,23 @@
 @import "tailwindcss";
-@import "poyraz-ui/preset.css";
+@import "@drapeui/core/preset.css";
 @plugin "@tailwindcss/typography";
+
+:root {
+  --poyraz-background: #ffffff;
+  --poyraz-foreground: #020617;
+}
+
+@layer base {
+  /* Drape UI v3 leaves headings to the app; these keep the look the pages were built with. */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-bold tracking-tight;
+  }
+}
 
 /**
  * Design System - Custom Theme

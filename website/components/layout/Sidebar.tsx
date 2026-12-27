@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Icon } from "@iconify/react";
-import { Badge } from "poyraz-ui/atoms";
+import { Badge } from "@drapeui/core/atoms";
 import type { Phase } from "@/lib/api";
 
 interface SidebarProps {

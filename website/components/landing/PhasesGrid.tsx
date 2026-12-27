@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Badge, Card, CardContent, CardHeader, CardTitle } from "poyraz-ui/atoms";
+import { Badge, Card, CardContent, CardHeader, CardTitle } from "@drapeui/core/atoms";
 import type { Phase } from "@/lib/api";
 
 interface PhasesGridProps {
